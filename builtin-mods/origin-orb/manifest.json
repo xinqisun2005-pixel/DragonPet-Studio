@@ -1,0 +1,11 @@
+{
+  "id": "origin-orb",
+  "name": "小星灵 (内置纯净基础形象)",
+  "version": "1.0.0",
+  "author": "Project Core",
+  "description": "程序内置的纯原创极简矢量桌面伙伴，不含任何第三方受限版权素材。可随时通过外部 mods 文件夹加载任意自定义角色。",
+  "renderType": "sprites",
+  "width": 200,
+  "height": 200,
+  "attribution": "MIT / 随本体独立授权"
+}

@@ -1,0 +1,60 @@
+appId: com.dragonpet.opencode
+productName: DragonPet-OpenCode
+npmRebuild: false
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - "!node_modules/@opencode/cli-windows-x64/**"
+  - "!node_modules/@opencode/cli-windows-x64-baseline/**"
+asarUnpack:
+  - "node_modules/sherpa-onnx-*/**"
+extraResources:
+  - from: builtin-mods
+    to: builtin-mods
+    filter:
+      - "**/*"
+  - from: resources/asr-models
+    to: asr-models
+    filter:
+      - "**/*"
+  - from: node_modules/@opencode/cli-windows-x64/bin/opencode.exe
+    to: opencode/opencode.exe
+  - from: plugins/dragonpet-opencode-plugin
+    to: plugins/dragonpet-opencode-plugin
+    filter:
+      - "**/*"
+  - from: build/icon.png
+    to: icon.png
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: "${productName}-Win-${version}-${arch}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+mac:
+  icon: build/icon.png
+  target:
+    - dmg
+    - zip
+  category: public.app-category.entertainment
+  extendInfo:
+    NSMicrophoneUsageDescription: "DragonPet needs microphone access when you hold the talk button for voice chat."
+  artifactName: "${productName}-Mac-${version}-${arch}.${ext}"
+linux:
+  icon: build/icon.png
+  target:
+    - AppImage
+    - deb
+  category: Utility
+  artifactName: "${productName}-Linux-${version}-${arch}.${ext}"

@@ -1,0 +1,32 @@
+{
+  "name": "dragonpet-opencode",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "DragonPet × OpenCode 2.x Desktop AI Agent Workbench & Embodied Pet",
+  "main": "dist-electron/main/index.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "test:agent": "npm run build && node scripts/test-agent.mjs",
+    "test:opencode": "npm run build && node scripts/test-opencode-integration.mjs",
+    "build": "tsc -p tsconfig.node.json && vite build",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "dist:linux": "npm run build && electron-builder --linux"
+  },
+  "devDependencies": {
+    "@opencode/cli": "^2.6.6",
+    "@opencode/plugin": "^2.6.6",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "@opencode/client": "^2.6.6",
+    "playwright-core": "^1.66.1",
+    "sherpa-onnx-node": "^2.0.4"
+  }
+}

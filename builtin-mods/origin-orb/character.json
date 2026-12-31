@@ -1,0 +1,67 @@
+{
+  "defaultFacing": "right",
+  "chromaKey": {
+    "enabled": false,
+    "color": "#00FF00",
+    "tolerance": 75,
+    "feather": 35
+  },
+  "animations": {
+    "idle": {
+      "frames": ["assets/idle.svg"],
+      "fps": 2,
+      "loop": true,
+      "flipWhenLeft": true
+    },
+    "walk": {
+      "frames": ["assets/walk.svg", "assets/idle.svg"],
+      "fps": 5,
+      "loop": true,
+      "flipWhenLeft": true
+    },
+    "dragged": {
+      "frames": ["assets/dragged.svg"],
+      "fps": 4,
+      "loop": true,
+      "flipWhenLeft": false
+    },
+    "falling": {
+      "frames": ["assets/dragged.svg"],
+      "fps": 4,
+      "loop": true,
+      "flipWhenLeft": false
+    },
+    "land": {
+      "frames": ["assets/idle.svg"],
+      "fps": 4,
+      "loop": false,
+      "flipWhenLeft": true
+    },
+    "pat": {
+      "frames": ["assets/happy.svg"],
+      "fps": 4,
+      "loop": true,
+      "flipWhenLeft": true
+    },
+    "sleep": {
+      "frames": ["assets/sleep.svg"],
+      "fps": 2,
+      "loop": true,
+      "flipWhenLeft": true
+    },
+    "talk": {
+      "frames": ["assets/happy.svg", "assets/idle.svg"],
+      "fps": 4,
+      "loop": true,
+      "flipWhenLeft": true
+    }
+  },
+  "customAnimations": {
+    "cheer": {
+      "frames": ["assets/happy.svg", "assets/idle.svg"],
+      "fps": 5,
+      "loop": true,
+      "flipWhenLeft": true
+    }
+  }
+}

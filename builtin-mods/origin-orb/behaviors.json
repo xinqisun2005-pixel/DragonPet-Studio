@@ -1,0 +1,27 @@
+[
+  {
+    "id": "wave",
+    "label": "✨ 开心闪耀",
+    "state": "custom",
+    "customAnimKey": "cheer",
+    "durationMs": 4000,
+    "line": "闪亮登场~ 有什么需要帮忙的吗？",
+    "mood": "happy"
+  },
+  {
+    "id": "nap",
+    "label": "💤 原地小憩",
+    "state": "sleep",
+    "durationMs": 7000,
+    "line": "先趴一会儿充充电……",
+    "mood": "sleepy"
+  },
+  {
+    "id": "stroll",
+    "label": "🐾 桌面漫步",
+    "state": "walk",
+    "durationMs": 5000,
+    "line": "哒哒哒~ 在桌面上散散步！",
+    "mood": "proud"
+  }
+]

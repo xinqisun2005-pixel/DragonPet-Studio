@@ -1,0 +1,10 @@
+{
+  "name": "dragonpet-opencode-plugin",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Official OpenCode 2.6.6 plugin embedding DragonPet desktop capabilities, workspace security guardrails, persona/memory injection, and arbitrary-path skills.",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  }
+}

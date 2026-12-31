@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <radialGradient id="bodyGrad" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#f3ecff"/>
+      <stop offset="55%" stop-color="#b79cff"/>
+      <stop offset="100%" stop-color="#7c5ce6"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="110" cy="158" rx="70" ry="42" fill="url(#bodyGrad)" stroke="#3e2a78" stroke-width="4"/>
+  <polygon points="110,92 116,108 134,108 120,118 124,134 110,124 96,134 100,118 86,108 104,108" fill="#fff5b8" stroke="#3e2a78" stroke-width="2.5" opacity="0.75"/>
+  <path d="M 80 154 Q 88 160 96 154" fill="none" stroke="#2d1e5f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 124 154 Q 132 160 140 154" fill="none" stroke="#2d1e5f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 104 168 Q 110 173 116 168" fill="none" stroke="#2d1e5f" stroke-width="3" stroke-linecap="round"/>
+</svg>
